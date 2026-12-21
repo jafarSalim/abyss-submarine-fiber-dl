@@ -1,0 +1,142 @@
+[
+ {
+  "snr_db": 9.6,
+  "pre_ber": 0.06628208333333334,
+  "post_ber": 0.06080208333333333,
+  "failed_cw": 200,
+  "codewords": 200
+ },
+ {
+  "snr_db": 9.8,
+  "pre_ber": 0.06276270833333333,
+  "post_ber": 0.055216875,
+  "failed_cw": 200,
+  "codewords": 200
+ },
+ {
+  "snr_db": 10.0,
+  "pre_ber": 0.059103125,
+  "post_ber": 0.04965395833333333,
+  "failed_cw": 200,
+  "codewords": 200
+ },
+ {
+  "snr_db": 10.2,
+  "pre_ber": 0.055449375,
+  "post_ber": 0.04332,
+  "failed_cw": 200,
+  "codewords": 200
+ },
+ {
+  "snr_db": 10.4,
+  "pre_ber": 0.052039166666666664,
+  "post_ber": 0.03691020833333333,
+  "failed_cw": 200,
+  "codewords": 200
+ },
+ {
+  "snr_db": 10.6,
+  "pre_ber": 0.04849395833333333,
+  "post_ber": 0.02980625,
+  "failed_cw": 200,
+  "codewords": 200
+ },
+ {
+  "snr_db": 10.65,
+  "pre_ber": 0.047745833333333335,
+  "post_ber": 0.027768333333333332,
+  "failed_cw": 200,
+  "codewords": 200
+ },
+ {
+  "snr_db": 10.7,
+  "pre_ber": 0.046960416666666664,
+  "post_ber": 0.025907083333333334,
+  "failed_cw": 200,
+  "codewords": 200
+ },
+ {
+  "snr_db": 10.75,
+  "pre_ber": 0.046385833333333334,
+  "post_ber": 0.024308333333333335,
+  "failed_cw": 197,
+  "codewords": 200
+ },
+ {
+  "snr_db": 10.8,
+  "pre_ber": 0.04550375,
+  "post_ber": 0.021495625,
+  "failed_cw": 197,
+  "codewords": 200
+ },
+ {
+  "snr_db": 10.85,
+  "pre_ber": 0.044615416666666664,
+  "post_ber": 0.017363125,
+  "failed_cw": 180,
+  "codewords": 200
+ },
+ {
+  "snr_db": 10.9,
+  "pre_ber": 0.043858125,
+  "post_ber": 0.01277875,
+  "failed_cw": 144,
+  "codewords": 200
+ },
+ {
+  "snr_db": 10.95,
+  "pre_ber": 0.042947708333333334,
+  "post_ber": 0.008034791666666668,
+  "failed_cw": 97,
+  "codewords": 200
+ },
+ {
+  "snr_db": 11.0,
+  "pre_ber": 0.042314791666666664,
+  "post_ber": 0.004173958333333333,
+  "failed_cw": 52,
+  "codewords": 200
+ },
+ {
+  "snr_db": 11.05,
+  "pre_ber": 0.04133083333333333,
+  "post_ber": 0.0013004166666666667,
+  "failed_cw": 18,
+  "codewords": 200
+ },
+ {
+  "snr_db": 11.1,
+  "pre_ber": 0.04077729166666667,
+  "post_ber": 0.0007910416666666667,
+  "failed_cw": 11,
+  "codewords": 200
+ },
+ {
+  "snr_db": 11.15,
+  "pre_ber": 0.03989895833333333,
+  "post_ber": 0.00012020833333333333,
+  "failed_cw": 2,
+  "codewords": 200
+ },
+ {
+  "snr_db": 11.2,
+  "pre_ber": 0.039164583333333336,
+  "post_ber": 0.0,
+  "failed_cw": 0,
+  "codewords": 200
+ },
+ {
+  "snr_db": 11.25,
+  "pre_ber": 0.03839979166666667,
+  "post_ber": 0.0,
+  "failed_cw": 0,
+  "codewords": 200
+ },
+ {
+  "snr_db": 11.3,
+  "pre_ber": 0.03767229166666667,
+  "post_ber": 0.0,
+  "failed_cw": 0,
+  "codewords": 200
+ }
+]
