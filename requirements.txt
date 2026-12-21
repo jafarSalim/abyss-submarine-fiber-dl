@@ -1,0 +1,6 @@
+numpy>=1.26
+scipy>=1.11
+torch>=2.2          # CPU build is enough; every model here trains on 1 thread
+matplotlib>=3.8
+cairocffi>=1.6      # only for the GIFs in demo/
+pytest>=8
